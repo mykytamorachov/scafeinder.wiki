@@ -1,1 +1,1 @@
-![mobile view was hear](https://lh6.googleusercontent.com/F5_iRNk50uSIewk-Zod1KIGeF1NM1xurt5ym-gcodDmvzNVoioNIbOlSYutveUSDkqPPZL6RH7-XMHg=w1366-h638)
+![mobile view was hear](https://raw.githubusercontent.com/romua/for_scaf_wiki/master/iPhone%2067%20%E2%80%93%201%20(1).png)
