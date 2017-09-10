@@ -1,1 +1,1 @@
-![main page was hear)](https://lh3.googleusercontent.com/xqKtFTp8VthG9lgIFznE7cK0wDsW6jGn8zCO9mIOED5weYMMq2A5vLYIVDiRXZj_nwFPpdrsngeGp68=w1366-h638-rw)
+![main page was hear)](https://raw.githubusercontent.com/romua/for_scaf_wiki/master/Web%201920%20%E2%80%93%201.png)
